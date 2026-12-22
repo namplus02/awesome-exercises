@@ -1,0 +1,2 @@
+# awesome-exercises
+Random experiments
